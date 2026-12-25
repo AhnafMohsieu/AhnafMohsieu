@@ -2,7 +2,7 @@
 
 <h1>Hi, I'm Md. Mahin Ahmed</h1>
 
-<h3>Building Offline-First Web Apps &amp; WordPress E-Commerce | Finance &amp; AI Research</h3>
+<h3>Building Web Apps &amp; WordPress E-Commerce | Finance &amp; AI Research</h3>
 
 <p>
   <a href="https://ahnafmohsieu.github.io/Portfolio/">
